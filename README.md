@@ -50,6 +50,8 @@ Provides a clear view of customer behavior through the retention rate metric, he
 Translates complex, large-scale data into a clean, modern UI that supports fast, data-driven decision-making.Business Problem:
 Sports retailers often struggle to move beyond basic reporting. The core challenge is converting raw transaction logs into clear, visual stories that inform high-level business strategy rather than just displaying raw numbers.
 
+Dashboard Image link : https://github.com/israraza45-lab/Decathlon-Sales-Customer-Analytics-Interactive-Dashboard/blob/main/decathon%20dashboard%20Snapshot.png
+
 8. Conclusion
 The project serves as a definitive proof that advanced data analytics can be successfully executed entirely within Microsoft Excel without needing external coding tools. By integrating Power Query for data transformation, DAX measures for complex calculations, and dynamic UI/UX design techniques, this dashboard provides a high-impact, professional-grade solution. .
 
